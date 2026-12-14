@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <h1>Student Registration</h1>
+    <form action="submit.php" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+            <p>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">E-mail Address:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </p>
+            <p>
+                <label for="DOB">Date Of Birth</label>
+                <input type="date" id="DOB" name="DOB" required>
+            </p>
+            <p>
+                <label for="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Course details</legend>
+            <p>
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option value="computer_science">HTML</option>
+                    <option value="mathematics">CSS</option>
+                    <option value="physics">JavaScript</option>
+                </select>
+            </p>
+            <p>
+                <label for="interests">Interests:</label>
+            </p>
+            <p>
+                <input type="checkbox" id="Web Design" name="interests" value="Web Design">
+                <label for="Web Design">Web Design</label>
+                <input type="checkbox" id="Data Science" name="interests" value="Data Science">
+                <label for="Data Science">Data Science</label>
+                <input type="checkbox" id="Coding" name="interests" value="Coding">
+                <label for="Coding">Coding</label>
+            </p>
+            <p>
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Drop a message"></textarea>
+            </p>
+        </fieldset>
+        <p>
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+        </p>         
+</body>
+</html>
