@@ -1,0 +1,28 @@
+/* main color #1758b7 */
+/* accent teal */
+/* text color #1a1a1a */
+/* light background color #f4f7fb */
+/* white */
+
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body {background-color: #f4f7fb;font-family: "Open Sans", sans-serif;line-height: 1.6;}
+h1,h2,h3 {color: #ca5f5f;font-family: "Montserrat", sans-serif;font-size: 2.5rem;text-align:center;letter-spacing: 0.05em;}
+nav a {color: green; text-decoration: underline;text-transform: uppercase;font-weight: 600;}
+p {color:rgb(0, 26, 255);font-size: 1.1rem;text-align: left;}
+a {color:green;text-decoration: none;}
+.card {background-color: #ffffff; padding: 20px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+#main-title {text-align: center; margin-top: 20px; text-transform: uppercase; font-size: 2.5em;}
+ 

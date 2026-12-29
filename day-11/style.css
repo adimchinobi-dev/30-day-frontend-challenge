@@ -1,0 +1,16 @@
+#title{
+    color: red;
+}
+.heading{
+    color:green;
+}
+h1{
+    color:blue;
+}
+.heading{
+    color:purple;
+}
+/* #title is an ID selector: 0,1,0,0 */
+/* .heading is a class selector: 0,0,1,0 */
+/* h1 is an element selector: 0,0,0,1 */
+/* style="..." is an inline style: 1,0,0,0 */
